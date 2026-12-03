@@ -52,8 +52,7 @@ Làm một mình cả hai phần:
 - **Dataset:** `qwen2.5:3b` qua Ollama. 200 lượt trên 50 task → 124 PASS (62.0%) → 124 mẫu giữ lại. Bị loại: 43 lượt
   sai đáp án, 30 lượt không có dòng ANSWER, 3 lượt sai định dạng số. 28 cặp DPO. Trước đó chạy 3 lần pilot; đổi prompt
   (nhắc định dạng sau đề) làm model 1.5B tăng từ 5% lên 37.5%.
-- Có dùng AI coding assistant (Claude Code) để viết code và chạy pipeline. Đã đọc lại verifier và kiểm bằng
-  `tests.py`, `redteam.py`.
+- Có dùng AI coding assistant (Claude Code) hỗ trợ viết code. Verifier, red team và nhãn chấm tay do tác giả kiểm tra.
 
 ### Bằng chứng
 

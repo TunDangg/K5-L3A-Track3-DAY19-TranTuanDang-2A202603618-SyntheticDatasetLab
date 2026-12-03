@@ -116,4 +116,4 @@ Mẫu bị loại kèm lý do: [`data/rejected_examples.md`](data/rejected_examp
 - Dedupe chỉ bắt bản trùng y hệt (sau chuẩn hoá khoảng trắng), chưa bắt bản gần trùng.
 - Mọi lời giải đến từ một model nên mang lỗi và văn phong của model đó.
 
-Có dùng AI coding assistant (Claude Code) để viết code; nhóm đã đọc và kiểm verifier bằng `tests.py` và `redteam.py`.
+Có dùng AI coding assistant (Claude Code) hỗ trợ viết code. Verifier, red team và nhãn chấm tay do tác giả kiểm tra.
