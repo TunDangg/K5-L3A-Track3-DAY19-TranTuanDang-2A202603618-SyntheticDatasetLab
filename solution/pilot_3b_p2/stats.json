@@ -1,0 +1,86 @@
+{
+  "models": {
+    "qwen2.5:3b": 40
+  },
+  "backends": {
+    "openai": 40
+  },
+  "temperatures": {
+    "0.8": 40
+  },
+  "prompt_versions": {
+    "p2": 40
+  },
+  "seeds": [
+    100000,
+    100009
+  ],
+  "attempts_total": 40,
+  "tasks": 10,
+  "k_per_task": {
+    "4": 10
+  },
+  "model_errors": 0,
+  "pass": 23,
+  "pass_rate": 0.575,
+  "duplicates_removed": 0,
+  "kept": 23,
+  "rejected": 17,
+  "reject_reasons": {
+    "no_answer_line": 11,
+    "wrong_value": 6
+  },
+  "tasks_with_any_pass": 8,
+  "tasks_mixed": 5,
+  "tasks_all_pass": 3,
+  "tasks_all_fail": 2,
+  "dpo_pairs": 5,
+  "verdict_changed_on_regrade": 0,
+  "by_difficulty": {
+    "1": {
+      "pass": 8,
+      "n": 12,
+      "rate": 0.6667
+    },
+    "2": {
+      "pass": 9,
+      "n": 12,
+      "rate": 0.75
+    },
+    "3": {
+      "pass": 6,
+      "n": 16,
+      "rate": 0.375
+    }
+  },
+  "by_template": {
+    "chuyen_dong": {
+      "pass": 0,
+      "n": 4,
+      "rate": 0.0
+    },
+    "giam_gia": {
+      "pass": 7,
+      "n": 8,
+      "rate": 0.875
+    },
+    "hinh_chu_nhat": {
+      "pass": 11,
+      "n": 12,
+      "rate": 0.9167
+    },
+    "tien_thoi": {
+      "pass": 2,
+      "n": 4,
+      "rate": 0.5
+    },
+    "tuoi": {
+      "pass": 3,
+      "n": 12,
+      "rate": 0.25
+    }
+  },
+  "verifier": [
+    "v3"
+  ]
+}

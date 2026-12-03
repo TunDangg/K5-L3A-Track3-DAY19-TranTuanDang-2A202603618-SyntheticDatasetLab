@@ -1,5 +1,8 @@
 # LAB 19 · Dataset từ environment của bạn
 
+> **Bài làm của nhóm Clove (L3A):** [`solution/README.md`](solution/README.md) · thông tin nhóm: [`TEAM.md`](TEAM.md).
+> Phần còn lại của trang này là đề bài gốc.
+
 **Dựng một environment nhỏ có verifier, rồi dùng nó để sinh và lọc một dataset của riêng bạn.**
 
 Đề tài, công cụ, model, ngôn ngữ, cách làm: bạn chọn. Không có starter pack, không có bước bắt buộc.
