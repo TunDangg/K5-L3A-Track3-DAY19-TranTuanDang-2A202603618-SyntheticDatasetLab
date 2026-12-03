@@ -64,4 +64,4 @@ Làm một mình cả hai phần:
 - Chấm tay verifier: [`solution/audit/audit_sheet.md`](solution/audit/audit_sheet.md) (50 nhãn), kết quả
   [`solution/audit/audit_result.md`](solution/audit/audit_result.md), tính lại bằng `cd solution && python3 audit.py score`.
   Kết quả: 20/20 mẫu được giữ đúng cả lập luận; 21/30 lượt `no_answer_line` có đáp số đúng (verifier loại oan).
-- Mã commit: [`f424b30`](https://github.com/TunDangg/K5-L3A-Track3-DAY19-Clove-SyntheticDatasetLab/commit/f424b30) (code, dataset, README, chấm tay)
+- Mã commit: [`6c90016`](https://github.com/TunDangg/K5-L3A-Track3-DAY19-Clove-SyntheticDatasetLab/commit/6c90016) (bản nộp cuối; code, dataset và chấm tay nằm ở [`f424b30`](https://github.com/TunDangg/K5-L3A-Track3-DAY19-Clove-SyntheticDatasetLab/commit/f424b30))
